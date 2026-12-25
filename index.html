@@ -3,41 +3,36 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Фарма-Симулятор</title>
+    <title>PharmLab — Симулятор фармацевта</title>
     <script src="https://telegram.org"></script>
     <link rel="preconnect" href="https://googleapis.com">
     <link rel="preconnect" href="https://gstatic.com" crossorigin>
     <link href="https://googleapis.com" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="bg-menu">
 
     <div class="top-bar">
-        <div class="money-badge">💰 <span id="moneyDisplay">1000</span> ₽</div>
+        <div class="money-badge">💵 <span id="moneyDisplay">100</span> $</div>
         <div class="sync-status" id="syncStatus">Загрузка...</div>
     </div>
 
     <div id="toast" class="toast"></div>
 
     <div id="screen-menu" class="screen active">
-        <h1 class="game-title">ФАРМА-АПТЕКА</h1>
-        <div class="pharmacist-stage">
-            <div class="avatar-frame">
-                👩‍⚕️
-                <div class="cross-badge">+</div>
-            </div>
-        </div>
+        <div style="margin-top: auto;"></div>
+        <h1 class="game-title">PHARMLAB</h1>
         <div class="px-box info-card" style="text-align:center;">
-            <b>Добро пожаловать на смену!</b><br><br>
-            1. Закупи нужные препараты по группам и изучи их справку.<br>
-            2. Разложи коробки по правильным полкам.<br>
-            3. Обслуживай покупателей на кассе и зарабатывай!
+            <b>Ночная дежурная аптека</b><br><br>
+            1. Закупи препараты на складе и изучи справку.<br>
+            2. Разложи коробки по нужным полкам.<br>
+            3. Обслуживай покупателей в окошке кассы!
         </div>
         <button class="px-btn green" style="font-size: 20px; padding: 16px;" onclick="startGame()">
             ▶ НАЧАТЬ СМЕНУ
         </button>
         <button class="px-btn white" style="font-size: 13px; padding: 10px;" onclick="resetProgress()">
-            🔄 Сбросить прогресс (начать заново)
+            🔄 Сбросить прогресс
         </button>
     </div>
 
@@ -52,7 +47,7 @@
     </div>
 
     <div id="screen-cashier" class="screen">
-        <h2 class="game-title" style="font-size:22px;">КАССА АПТЕКИ</h2>
+        <h2 class="game-title" style="font-size:22px;">ОКОШКО КАССЫ</h2>
         <div id="cashierContainer" style="display:flex; flex-direction:column; gap:12px;"></div>
     </div>
 
